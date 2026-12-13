@@ -1,6 +1,11 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="Carbon.Negtive" width="100%"/>
+
+</div>
+
 **Language:** [![English](https://img.shields.io/badge/English-English-blue?style=flat-square)](README.en.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E4%B8%AD%E6%96%87%E7%89%88-blue?style=flat-square)](README.md)
 
-# Carbon.Negtive — Negative Carbon Technology Platform
 
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-%23000000?logo=next.js)](https://nextjs.org/)
